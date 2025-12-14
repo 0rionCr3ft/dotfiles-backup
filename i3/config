@@ -1,0 +1,17 @@
+set $mod Mod4
+font pango:JetBrains Mono 10
+bindsym $mod+Return exec alacritty
+bindsym $mod+d exec rofi -show run
+bindsym $mod+Shift+q kill
+bindsym $mod+Shift+r restart
+bindsym $mod+Shift+e exec "i3-nagbar -t warning -m 'Exit i3?' -b 'Yes' 'i3-msg exit'"
+bindsym $mod+h focus left
+bindsym $mod+j focus down
+bindsym $mod+k focus up
+bindsym $mod+l focus right
+gaps inner 10
+gaps outer 5
+bar {
+    status_command i3status
+    position top
+}
