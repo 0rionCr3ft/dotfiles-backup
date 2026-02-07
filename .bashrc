@@ -14,3 +14,8 @@ alias cls='clear'
 PS1='\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ '
 
 [ -f ~/.fzf.bash ] && source ~/.fzf.bash
+
+# added tmux auto-attach
+if command -v tmux &> /dev/null && [ -z "$TMUX" ]; then
+    tmux attach -t default || tmux new -s default
+fi
